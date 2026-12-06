@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shakirshukoor.github.io/baazonwheelz/sitemap.xml

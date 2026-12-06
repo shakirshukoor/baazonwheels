@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101a27">
+    <meta name="robots" content="noindex,follow">
+    <meta name="description" content="Prepare a mobile mechanic service enquiry for Baaz On Wheels in Halifax Regional Municipality. Your preferred appointment time is not confirmed until discussed.">
+    <title>Request Mobile Mechanic Service | Baaz On Wheels</title>
+    <link rel="canonical" href="https://shakirshukoor.github.io/baazonwheelz/booking.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://shakirshukoor.github.io/baazonwheelz/booking.html">
+    <meta property="og:site_name" content="Baaz On Wheels">
+    <meta property="og:title" content="Request Mobile Mechanic Service | Baaz On Wheels">
+    <meta property="og:description" content="Prepare a mobile mechanic service enquiry for Baaz On Wheels in Halifax Regional Municipality. Your preferred appointment time is not confirmed until discussed.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&amp;fit=crop&amp;w=1200&amp;q=85">
+    <meta property="og:image:alt" content="Baaz On Wheels mobile automotive service in Halifax">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body class="service-site booking-site">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html#home" aria-label="Baaz On Wheels, home">
+          <span class="brand-mark"><img src="logo.jpeg" alt="Baaz On Wheels logo"></span>
+          <span class="brand-copy"><strong>Baaz On Wheels</strong><span>Mobile automotive service</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="services.html">Services</a><a href="about.html">About</a>
+          <a href="index.html#how-it-works">How it works</a>
+          <a href="index.html#service-area">Service area</a>
+          <a href="index.html#faqs">FAQs</a>
+          <a class="button button-small button-accent nav-cta" href="tel:+17824466337">Call now</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="booking-hero">
+        <div class="container booking-hero-inner">
+          <div>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> SERVICE ENQUIRY · HALIFAX AREA</p>
+            <h1>Tell us what your<br><span>vehicle needs.</span></h1>
+            <p>Share your vehicle details and preferred visit time. We’ll confirm service availability and appointment options with you.</p>
+          </div>
+          <a class="booking-call-card" href="tel:+17824466337">
+            <span class="booking-call-icon" aria-hidden="true">☎</span>
+            <span><small>Prefer to speak now?</small><strong>Call 782-446-6337</strong></span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="booking-main section">
+        <div class="container booking-layout">
+          <div class="booking-form-column">
+            <div class="booking-section-intro">
+              <p class="eyebrow"><span class="eyebrow-line"></span> REQUEST AN APPOINTMENT</p>
+              <h2>Vehicle enquiry</h2>
+              <p>Fields marked <span aria-hidden="true">*</span> are required. Your date and time are preferences, not a confirmed booking.</p>
+            </div>
+
+            <div class="form-connection-note" role="note">
+              <strong>Online form connection is not set up yet.</strong>
+              <span>Reviewing this form does not submit or save your information. If you choose WhatsApp, the details are included in the link so WhatsApp can prepare a message draft; they are not sent to Baaz On Wheels unless you tap Send in WhatsApp.</span>
+            </div>
+
+            <div class="form-error-summary" id="form-errors" role="alert" tabindex="-1" hidden></div>
+            <form class="booking-form" id="booking-form" novalidate>
+              <fieldset class="form-group">
+                <legend><span>01</span> Your contact details</legend>
+                <div class="form-grid">
+                  <div class="form-field">
+                    <label for="customer-name">Full name <span aria-hidden="true">*</span></label>
+                    <input id="customer-name" name="customerName" autocomplete="name" required maxlength="100" aria-describedby="customer-name-error">
+                    <span class="field-error" id="customer-name-error"></span>
+                  </div>
+                  <div class="form-field">
+                    <label for="customer-phone">Phone number <span aria-hidden="true">*</span></label>
+                    <input id="customer-phone" name="customerPhone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="30" aria-describedby="customer-phone-error">
+                    <span class="field-error" id="customer-phone-error"></span>
+                  </div>
+                  <div class="form-field form-field-wide">
+                    <label for="customer-email">Email address <span aria-hidden="true">*</span></label>
+                    <input id="customer-email" name="customerEmail" type="email" autocomplete="email" inputmode="email" required maxlength="254" aria-describedby="customer-email-error">
+                    <span class="field-error" id="customer-email-error"></span>
+                  </div>
+                  <div class="form-field form-field-wide">
+                    <label for="service-address">Service address <span aria-hidden="true">*</span></label>
+                    <input id="service-address" name="serviceAddress" autocomplete="street-address" required maxlength="200" placeholder="Street address and community" aria-describedby="service-address-hint service-address-error">
+                    <small class="field-hint" id="service-address-hint">Service area: Halifax, Dartmouth, Cole Harbour and Lower Sackville. Additional travel charges apply farther away.</small>
+                    <span class="field-error" id="service-address-error"></span>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="form-group">
+                <legend><span>02</span> Your vehicle</legend>
+                <div class="form-grid vehicle-fields">
+                  <div class="form-field">
+                    <label for="vehicle-year">Year <span aria-hidden="true">*</span></label>
+                    <input id="vehicle-year" name="vehicleYear" inputmode="numeric" pattern="[0-9]{4}" minlength="4" maxlength="4" placeholder="e.g. 2018" required aria-describedby="vehicle-year-error">
+                    <span class="field-error" id="vehicle-year-error"></span>
+                  </div>
+                  <div class="form-field">
+                    <label for="vehicle-make">Make <span aria-hidden="true">*</span></label>
+                    <input id="vehicle-make" name="vehicleMake" autocomplete="off" required maxlength="50" placeholder="e.g. Honda" aria-describedby="vehicle-make-error">
+                    <span class="field-error" id="vehicle-make-error"></span>
+                  </div>
+                  <div class="form-field">
+                    <label for="vehicle-model">Model <span aria-hidden="true">*</span></label>
+                    <input id="vehicle-model" name="vehicleModel" autocomplete="off" required maxlength="60" placeholder="e.g. Civic" aria-describedby="vehicle-model-error">
+                    <span class="field-error" id="vehicle-model-error"></span>
+                  </div>
+                  <div class="form-field form-field-wide">
+                    <label for="vehicle-registration">Vehicle registration <span class="optional-label">Optional</span></label>
+                    <input id="vehicle-registration" name="vehicleRegistration" autocomplete="off" maxlength="20" aria-describedby="vehicle-registration-hint">
+                    <small class="field-hint" id="vehicle-registration-hint">Only share this if it helps us identify the vehicle.</small>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="form-group">
+                <legend><span>03</span> Service and timing</legend>
+                <div class="form-grid">
+                  <div class="form-field form-field-wide">
+                    <label for="requested-service">Requested service <span aria-hidden="true">*</span></label>
+                    <select id="requested-service" name="requestedService" required aria-describedby="service-availability-hint requested-service-error">
+                      <option value="">Choose a service to ask about</option>
+                      <option value="Engine diagnostics">Engine diagnostics (availability to be confirmed)</option>
+                      <option value="Brake repair">Brake repair (availability to be confirmed)</option>
+                      <option value="Oil and filter change">Oil and filter change (availability to be confirmed)</option>
+                      <option value="Battery testing or replacement">Battery testing or replacement (availability to be confirmed)</option>
+                      <option value="Starter or alternator">Starter or alternator (availability to be confirmed)</option>
+                      <option value="General maintenance">General maintenance (availability to be confirmed)</option>
+                      <option value="Pre-purchase inspection">Pre-purchase inspection (availability to be confirmed)</option>
+                      <option value="Other service request">Other service request (please describe below)</option>
+                    </select>
+                    <small class="field-hint" id="service-availability-hint">Service categories are enquiries only; availability and vehicle fit are confirmed before arranging work.</small>
+                    <span class="field-error" id="requested-service-error"></span>
+                  </div>
+                  <div class="form-field form-field-wide">
+                    <label for="vehicle-problem">Describe the vehicle problem or requested work <span aria-hidden="true">*</span></label>
+                    <textarea id="vehicle-problem" name="vehicleProblem" rows="5" required minlength="10" maxlength="600" placeholder="What are you noticing? Include warning lights, sounds, symptoms or relevant details." aria-describedby="vehicle-problem-hint vehicle-problem-error"></textarea>
+                    <small class="field-hint" id="vehicle-problem-hint">Please avoid including payment card, account or other sensitive information.</small>
+                    <span class="field-error" id="vehicle-problem-error"></span>
+                  </div>
+                  <div class="form-field">
+                    <label for="preferred-date">Preferred appointment date <span aria-hidden="true">*</span></label>
+                    <input id="preferred-date" name="preferredDate" type="date" required aria-describedby="appointment-hint preferred-date-error">
+                    <span class="field-error" id="preferred-date-error"></span>
+                  </div>
+                  <div class="form-field">
+                    <label for="preferred-time">Preferred appointment time <span aria-hidden="true">*</span></label>
+                    <input id="preferred-time" name="preferredTime" type="time" required aria-describedby="appointment-hint preferred-time-error">
+                    <span class="field-error" id="preferred-time-error"></span>
+                  </div>
+                  <small class="field-hint form-field-wide" id="appointment-hint">This is a preferred time only. We’ll contact you to confirm availability.</small>
+                  <div class="form-field form-field-wide">
+                    <label for="vehicle-photos">Vehicle photos <span class="optional-label">Optional</span></label>
+                    <input id="vehicle-photos" name="vehiclePhotos" type="file" accept="image/*" multiple aria-describedby="vehicle-photos-hint vehicle-photos-error">
+                    <small class="field-hint" id="vehicle-photos-hint">Choose up to 5 images, max 8 MB each. Photos are not uploaded by this website; you’ll need to attach them in WhatsApp yourself.</small>
+                    <span class="field-error" id="vehicle-photos-error"></span>
+                  </div>
+                </div>
+              </fieldset>
+
+              <button class="button button-accent review-request-button" id="review-request" type="submit">Review enquiry details <span aria-hidden="true">&#8594;</span></button>
+            </form>
+
+            <section class="booking-confirmation" id="booking-confirmation" aria-labelledby="confirmation-title" tabindex="-1" hidden>
+              <p class="eyebrow"><span class="eyebrow-line"></span> DETAILS CHECKED</p>
+              <h2 id="confirmation-title">Your enquiry is ready to review.</h2>
+              <p class="confirmation-warning"><strong>Not sent or saved.</strong> This GitHub Pages website has no form receiver connected. Your appointment is not booked or confirmed.</p>
+              <p>If you choose WhatsApp, the link includes your details so WhatsApp can prepare a message draft addressed to Baaz On Wheels. WhatsApp processes that link when it opens; the message is not sent to Baaz On Wheels until you tap <strong>Send</strong>. Attach any selected photos there; this page has not uploaded them.</p>
+              <label class="whatsapp-consent"><input type="checkbox" id="whatsapp-consent"><span>I agree to open WhatsApp with the contact, address, vehicle and enquiry details I entered. I understand WhatsApp processes those details to prepare the draft, and the message is not sent to Baaz On Wheels until I tap Send.</span></label>
+              <div class="confirmation-actions">
+                <a class="button button-whatsapp is-disabled" id="whatsapp-enquiry" href="https://wa.me/17824466337" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">Continue in WhatsApp <span aria-hidden="true">&#8599;</span></a>
+                <a class="button button-outline-dark" href="sms:+17824466337?body=Hi%20Baaz%20On%20Wheels%2C%20I%20have%20a%20vehicle%20service%20enquiry%20to%20discuss.">Text 782-446-6337</a>
+                <a class="button button-outline-dark" href="tel:+17824466337">Call 782-446-6337</a>
+              </div>
+              <a class="button button-outline-dark confirmation-email" href="mailto:Baazonwheelsmcsltd@gmail.com" aria-label="Email Baaz On Wheels">Email us</a>
+            </section>
+          </div>
+
+          <aside class="booking-aside">
+            <div class="booking-aside-card">
+              <p class="eyebrow"><span class="eyebrow-line"></span> BEFORE YOU SEND</p>
+              <h2>A quick note.</h2>
+              <ul>
+                <li>We’ll confirm whether the requested work is available for your vehicle.</li>
+                <li>Your date and time are preferences, not a confirmed appointment.</li>
+                <li>Additional travel charges apply for farther locations; we’ll discuss these before arranging service.</li>
+                <li>For urgent help, call us directly at <a href="tel:+17824466337">782-446-6337</a>.</li>
+              </ul>
+            </div>
+            <div class="booking-aside-card booking-aside-service">
+              <span class="aside-pin" aria-hidden="true">⌖</span>
+              <strong>Mobile service area</strong>
+              <p>Halifax · Dartmouth · Cole Harbour · Lower Sackville</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="footer-brand"><a class="brand brand-footer" href="index.html#home" aria-label="Baaz On Wheels, home"><span class="brand-mark"><img src="logo.jpeg" alt="Baaz On Wheels logo"></span><span class="brand-copy"><strong>Baaz On Wheels</strong><span>Mobile automotive service</span></span></a><p>Vehicle care, brought to your location across the Halifax area.</p></div>
+        <div class="footer-column"><strong>Explore</strong><a href="services.html">Services</a><a href="index.html#service-area">Service area</a><a href="index.html#faqs">FAQs</a><a href="about.html">About Baaz On Wheels</a></div>
+        <div class="footer-column"><strong>Service area</strong><span>Halifax · Dartmouth</span><span>Cole Harbour · Lower Sackville</span><span>Farther travel may cost extra.</span></div>
+        <div class="footer-column"><strong>Get in touch</strong><a href="tel:+17824466337">782-446-6337</a><a href="sms:+17824466337">Text us</a><a href="https://wa.me/17824466337" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="mailto:Baazonwheelsmcsltd@gmail.com">Email us</a></div>
+      </div>
+      <div class="container footer-bottom"><span>© <span id="current-year">2026</span> Baaz On Wheels. All rights reserved.</span><a href="#main">Back to top ↑</a><span>Halifax, Nova Scotia, Canada</span></div>
+    </footer>
+  </body>
+</html>
