@@ -12,7 +12,7 @@ window.WORK_SHOWCASE = {
       title: "Tire change",
       category: "maintenance",
       description: "A vehicle raised during an on-site tire change.",
-      image: "tire%20change.jpeg",
+      image: "tire change.jpeg",
       alt: "A black car raised on a red jack during a tire change, with a wheel nearby.",
     },
     {
@@ -36,7 +36,7 @@ window.WORK_SHOWCASE = {
       title: "Engine bay",
       category: "engine",
       description: "A wider view of exposed engine components.",
-      image: "WhatsApp%20Image%202026-12-05%20at%208.43.40%20PM.jpeg",
+      image: "WhatsApp Image 2026-12-05 at 8.43.40 PM.jpeg",
       alt: "Wider view of an open engine bay with exposed engine components.",
     },
   ],
