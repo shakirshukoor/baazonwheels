@@ -24,6 +24,15 @@
     image.alt = item.alt;
     image.loading = "lazy";
     image.decoding = "async";
+    image.addEventListener("error", () => {
+      image.hidden = true;
+      const fallback = makeElement("span", "work-card-media-fallback");
+      fallback.append(
+        makeElement("strong", "", "Photo unavailable"),
+        makeElement("small", "", "Publish the supplied photo to replace this placeholder.")
+      );
+      button.append(fallback);
+    }, { once: true });
     button.append(image);
     return button;
   };

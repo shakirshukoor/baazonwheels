@@ -521,6 +521,10 @@ h2 { margin-bottom: 0; font-size: clamp(34px, 4vw, 48px); font-weight: 700; line
 .work-card { min-width: 0; border: 1px solid #e1e2df; background: white; }
 .work-card-photo { position: relative; width: 100%; display: block; overflow: hidden; padding: 0; border: 0; background: #e8e8e4; cursor: zoom-in; }
 .work-card-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: transform .35s ease; }
+.work-card-photo img[hidden] { display: none; }
+.work-card-media-fallback { min-height: 420px; display: grid; align-content: center; justify-items: center; gap: 7px; padding: 24px; color: var(--muted); background: linear-gradient(135deg, #eef0ef, #e4e6e3); text-align: center; }
+.work-card-media-fallback strong { color: var(--ink); font-family: var(--font-display); font-size: 12px; }
+.work-card-media-fallback small { max-width: 210px; font-size: 9px; line-height: 1.7; }
 .work-card-photo:hover img { transform: scale(1.035); }
 .work-card-details { min-height: 126px; padding: 17px 17px 18px; }
 .work-card-category { margin: 0 0 7px; color: var(--accent-dark); font-size: 9px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
