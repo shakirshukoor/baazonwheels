@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101a27">
+    <meta name="description" content="See genuine work photos shared by Baaz On Wheels, a mobile mechanic serving Halifax, Dartmouth, Cole Harbour and Lower Sackville.">
+    <title>Work Gallery | Baaz On Wheels</title>
+    <link rel="canonical" href="https://shakirshukoor.github.io/baazonwheelz/work-gallery.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <script src="showcase-data.js" defer></script>
+    <script src="showcase.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html#home" aria-label="Baaz On Wheels, home">
+          <span class="brand-mark"><img src="logo.jpeg" alt="Baaz On Wheels logo"></span>
+          <span class="brand-copy">
+            <strong>Baaz On Wheels</strong>
+            <span>Mobile automotive service</span>
+          </span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+          <span></span><span></span>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="services.html">Services</a>
+          <a href="about.html">About</a>
+          <a href="work-gallery.html" aria-current="page">Our work</a>
+          <a href="index.html#how-it-works">How it works</a>
+          <a href="index.html#about">Why choose us</a>
+          <a href="index.html#service-area">Service area</a>
+          <a href="index.html#faqs">FAQs</a>
+          <a class="button button-small button-accent nav-cta" href="booking.html">Request service</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="showcase-page-hero">
+        <div class="container showcase-page-hero-inner">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> BAAZ ON WHEELS · HALIFAX, NS</p>
+          <h1>Real work.<br><span>Real photos.</span></h1>
+          <p>Photos shared by the business, with no customer or vehicle details added.</p>
+        </div>
+      </section>
+
+      <section class="section gallery-section" aria-labelledby="gallery-heading">
+        <div class="container">
+          <div class="section-heading heading-split">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> WORK PHOTOS</p>
+              <h2 id="gallery-heading">The gallery</h2>
+            </div>
+            <p class="section-intro">Browse the supplied photos by service category. Select a photo to view it larger.</p>
+          </div>
+          <div class="showcase-filters" role="group" aria-label="Filter work by category">
+            <button type="button" data-category-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-category-filter="brakes" aria-pressed="false">Brakes</button>
+            <button type="button" data-category-filter="engine" aria-pressed="false">Engine</button>
+            <button type="button" data-category-filter="battery" aria-pressed="false">Battery</button>
+            <button type="button" data-category-filter="diagnostics" aria-pressed="false">Diagnostics</button>
+            <button type="button" data-category-filter="maintenance" aria-pressed="false">Maintenance</button>
+          </div>
+          <p class="showcase-result-count" data-gallery-count aria-live="polite"></p>
+          <div class="showcase-project-grid gallery-grid" data-gallery-grid></div>
+          <p class="showcase-empty" data-gallery-empty hidden>No photos or videos are available in this category yet.</p>
+          <noscript><p class="showcase-empty">Enable JavaScript to view and filter the work photos.</p></noscript>
+        </div>
+      </section>
+
+      <section class="section before-after-section" aria-labelledby="before-after-heading">
+        <div class="container">
+          <div class="section-heading heading-split">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> BEFORE &amp; AFTER</p>
+              <h2 id="before-after-heading">See the difference.</h2>
+            </div>
+            <p class="section-intro">Side-by-side comparisons will be added when matching before and after photos are supplied.</p>
+          </div>
+          <div class="comparison-grid" data-comparison-grid></div>
+          <p class="showcase-empty" data-comparison-empty>No matching before-and-after photo pairs have been supplied yet.</p>
+        </div>
+      </section>
+
+      <section class="section video-showcase-section" id="videos" aria-labelledby="videos-heading">
+        <div class="container">
+          <div class="section-heading heading-split">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> VIDEO SHOWCASE</p>
+              <h2 id="videos-heading">Work in motion.</h2>
+            </div>
+            <p class="section-intro">YouTube and Vimeo videos can be opened here on demand. Nothing plays or loads until you choose a video.</p>
+          </div>
+          <div class="showcase-video-grid" data-video-grid></div>
+          <p class="showcase-empty" data-video-empty>No videos have been supplied yet. Add a video URL and its custom thumbnail to the showcase data to feature it here.</p>
+        </div>
+      </section>
+
+      <section class="showcase-gallery-cta">
+        <div class="container showcase-gallery-cta-inner">
+          <div>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> MOBILE MECHANIC · HALIFAX, NS</p>
+            <h2>Have a question about your vehicle?</h2>
+            <p>Get in touch with Baaz On Wheels to discuss the service you need.</p>
+          </div>
+          <a class="button button-accent" href="booking.html">Request service <span aria-hidden="true">&#8594;</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="footer-brand">
+          <a class="brand brand-footer" href="index.html#home" aria-label="Baaz On Wheels, back to top">
+            <span class="brand-mark"><img src="logo.jpeg" alt="Baaz On Wheels logo"></span>
+            <span class="brand-copy"><strong>Baaz On Wheels</strong><span>Mobile automotive service</span></span>
+          </a>
+          <p>Vehicle care, brought to your location in Halifax, Nova Scotia.</p>
+        </div>
+        <div class="footer-column"><strong>Explore</strong><a href="services.html">Services</a><a href="work-gallery.html">Our work</a><a href="index.html#how-it-works">How it works</a><a href="index.html#about">Why choose us</a><a href="index.html#faqs">FAQs</a><a href="about.html">About Baaz On Wheels</a></div>
+        <div class="footer-column"><strong>Service area</strong><span>Halifax</span><span>Dartmouth</span><span>Cole Harbour</span><span>Lower Sackville</span><span>Additional travel charges apply farther away.</span></div>
+        <div class="footer-column"><strong>Get in touch</strong><a href="tel:+17824466337">782-446-6337</a><a href="mailto:Baazonwheelsmcsltd@gmail.com">Baazonwheelsmcsltd@gmail.com</a></div>
+      </div>
+      <div class="container footer-bottom"><span>© <span id="current-year">2026</span> Baaz On Wheels. All rights reserved.</span><a href="index.html#home">Back to top ↑</a><span>Halifax, Nova Scotia, Canada</span></div>
+    </footer>
+    <dialog class="showcase-lightbox" data-image-dialog aria-label="Photo viewer">
+      <button class="showcase-dialog-close" type="button" data-close-dialog aria-label="Close photo viewer">&times;</button>
+      <figure>
+        <img data-lightbox-image alt="">
+        <figcaption data-lightbox-caption></figcaption>
+      </figure>
+    </dialog>
+    <dialog class="showcase-lightbox showcase-video-dialog" data-video-dialog aria-label="Video viewer">
+      <button class="showcase-dialog-close" type="button" data-close-dialog aria-label="Close video viewer">&times;</button>
+      <div class="showcase-video-frame" data-video-frame></div>
+    </dialog>
+  </body>
+</html>

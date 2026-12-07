@@ -1,0 +1,45 @@
+window.WORK_SHOWCASE = {
+  categories: {
+    brakes: "Brakes",
+    engine: "Engine",
+    battery: "Battery",
+    diagnostics: "Diagnostics",
+    maintenance: "Maintenance",
+  },
+  projects: [
+    {
+      id: "tire-change",
+      title: "Tire change",
+      category: "maintenance",
+      description: "A vehicle raised during an on-site tire change.",
+      image: "media/photos/on-site-tire-change.jpg",
+      alt: "A black car raised on a red jack during a tire change, with a wheel nearby.",
+    },
+    {
+      id: "brake-assembly",
+      title: "Brake assembly",
+      category: "brakes",
+      description: "Brake assembly visible with the wheel removed.",
+      image: "media/photos/brake-assembly-work.jpg",
+      alt: "Close view of a vehicle brake assembly and wheel hub with the wheel removed.",
+    },
+    {
+      id: "engine-components",
+      title: "Engine components",
+      category: "engine",
+      description: "Engine components visible during hands-on work.",
+      image: "media/photos/engine-components-work.jpg",
+      alt: "Close view of exposed engine components and timing chain.",
+    },
+    {
+      id: "engine-bay",
+      title: "Engine bay",
+      category: "engine",
+      description: "A wider view of exposed engine components.",
+      image: "media/photos/engine-bay-work.jpg",
+      alt: "Wider view of an open engine bay with exposed engine components.",
+    },
+  ],
+  beforeAfter: [],
+  videos: [],
+};

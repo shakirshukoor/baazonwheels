@@ -21,6 +21,7 @@ if (menuToggle && primaryNav) {
 
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") {
+      if (document.querySelector("dialog[open]")) return;
       closeMenu();
       menuToggle.focus();
     }

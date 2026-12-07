@@ -20,6 +20,8 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
+    <script src="showcase-data.js" defer></script>
+    <script src="showcase.js" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -54,6 +56,7 @@
         </button>
         <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
           <a href="services.html">Services</a><a href="about.html">About</a>
+          <a href="work-gallery.html">Our work</a>
           <a href="#how-it-works">How it works</a>
           <a href="#about">Why choose us</a>
           <a href="#service-area">Service area</a>
@@ -149,6 +152,32 @@
           </div>
           <p class="service-disclaimer">All service categories are subject to confirmation based on the vehicle and requested work.</p>
           <a class="button button-outline-dark services-preview-link" href="services.html">Explore services </a>
+        </div>
+      </section>
+
+      <section class="section showcase-section" id="work">
+        <div class="container">
+          <div class="section-heading heading-split">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> REAL WORK · REAL PHOTOS</p>
+              <h2>Hands-on work,<br>shown as it is.</h2>
+            </div>
+            <p class="section-intro">A look at work shared by Baaz On Wheels. Vehicle details and repair outcomes are not listed unless provided.</p>
+          </div>
+          <div class="showcase-project-grid" data-featured-projects aria-label="Featured repair work"></div>
+          <noscript><p class="showcase-empty">Enable JavaScript to view the work photos.</p></noscript>
+          <div class="showcase-home-footer">
+            <p>Every photo here was supplied by the business.</p>
+            <a class="button button-outline-dark" href="work-gallery.html">View the full gallery <span aria-hidden="true">&#8594;</span></a>
+          </div>
+          <div class="showcase-video-teaser">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> VIDEO SHOWCASE</p>
+              <h3>Video clips</h3>
+              <p>No business videos have been supplied yet. Video previews will appear here when they are added.</p>
+            </div>
+            <a class="text-link text-link-dark" href="work-gallery.html#videos">Video gallery <span aria-hidden="true">&#8594;</span></a>
+          </div>
         </div>
       </section>
 
@@ -315,11 +344,22 @@
           </a>
           <p>Vehicle care, brought to your location in Halifax, Nova Scotia.</p>
         </div>
-        <div class="footer-column"><strong>Explore</strong><a href="services.html">Services</a><a href="#how-it-works">How it works</a><a href="#about">Why choose us</a><a href="#faqs">FAQs</a><a href="about.html">About Baaz On Wheels</a></div>
+        <div class="footer-column"><strong>Explore</strong><a href="services.html">Services</a><a href="work-gallery.html">Our work</a><a href="#how-it-works">How it works</a><a href="#about">Why choose us</a><a href="#faqs">FAQs</a><a href="about.html">About Baaz On Wheels</a></div>
         <div class="footer-column"><strong>Service area</strong><span>Halifax</span><span>Dartmouth</span><span>Cole Harbour</span><span>Lower Sackville</span><span>Additional travel charges apply farther away.</span></div>
         <div class="footer-column"><strong>Get in touch</strong><a href="tel:+17824466337">782-446-6337</a><a href="mailto:Baazonwheelsmcsltd@gmail.com">Baazonwheelsmcsltd@gmail.com</a></div>
       </div>
       <div class="container footer-bottom"><span>© <span id="current-year">2026</span> Baaz On Wheels. All rights reserved.</span><a href="#home">Back to top ↑</a><span>Halifax, Nova Scotia, Canada</span></div>
     </footer>
+    <dialog class="showcase-lightbox" data-image-dialog aria-label="Photo viewer">
+      <button class="showcase-dialog-close" type="button" data-close-dialog aria-label="Close photo viewer">&times;</button>
+      <figure>
+        <img data-lightbox-image alt="">
+        <figcaption data-lightbox-caption></figcaption>
+      </figure>
+    </dialog>
+    <dialog class="showcase-lightbox showcase-video-dialog" data-video-dialog aria-label="Video viewer">
+      <button class="showcase-dialog-close" type="button" data-close-dialog aria-label="Close video viewer">&times;</button>
+      <div class="showcase-video-frame" data-video-frame></div>
+    </dialog>
   </body>
 </html>
