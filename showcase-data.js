@@ -12,7 +12,7 @@ window.WORK_SHOWCASE = {
       title: "Tire change",
       category: "maintenance",
       description: "A vehicle raised during an on-site tire change.",
-      image: "media/photos/on-site-tire-change.jpg",
+      image: "tire%20change.jpeg",
       alt: "A black car raised on a red jack during a tire change, with a wheel nearby.",
     },
     {
@@ -20,7 +20,7 @@ window.WORK_SHOWCASE = {
       title: "Brake assembly",
       category: "brakes",
       description: "Brake assembly visible with the wheel removed.",
-      image: "media/photos/brake-assembly-work.jpg",
+      image: "3.jpeg",
       alt: "Close view of a vehicle brake assembly and wheel hub with the wheel removed.",
     },
     {
@@ -28,7 +28,7 @@ window.WORK_SHOWCASE = {
       title: "Engine components",
       category: "engine",
       description: "Engine components visible during hands-on work.",
-      image: "media/photos/engine-components-work.jpg",
+      image: "2.jpeg",
       alt: "Close view of exposed engine components and timing chain.",
     },
     {
@@ -36,7 +36,7 @@ window.WORK_SHOWCASE = {
       title: "Engine bay",
       category: "engine",
       description: "A wider view of exposed engine components.",
-      image: "media/photos/engine-bay-work.jpg",
+      image: "WhatsApp%20Image%202026-12-05%20at%208.43.40%20PM.jpeg",
       alt: "Wider view of an open engine bay with exposed engine components.",
     },
   ],
